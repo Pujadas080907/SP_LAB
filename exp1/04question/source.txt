@@ -1,0 +1,7 @@
+# This is a comment line
+Welcome to Python programming.
+# This line should be removed
+File handling is useful.
+Learning comments removal.
+# Another comment
+End of file.

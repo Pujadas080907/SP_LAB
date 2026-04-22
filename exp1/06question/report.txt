@@ -1,0 +1,2 @@
+bad: 3 times 
+ugly: 2 times 

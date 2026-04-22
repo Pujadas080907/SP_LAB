@@ -1,0 +1,4 @@
+Welcome to Python programming.
+File handling is useful.
+Learning comments removal.
+End of file.
